@@ -11,11 +11,15 @@ This Privacy Policy describes how Heureka Labs, Inc., a Delaware corporation ("H
 •	Organizational information: institution name, billing information, administrative contacts, additional information voluntarily provided by Users or Organizations, such as notes, context, policies, preferences, or institutional configurations;
 •	User Data: research files, data, text, code, notes, and other content uploaded or created on the Platform, including those used for projects and backups;
 •	Response quality feedback: optional ratings (e.g., helpful / not helpful) and any associated voluntary free-text comments submitted through in-Platform feedback tools regarding agent responses and Outputs;
-•	Communications: support requests, feedback, and correspondence with Heureka Labs.
+•	Communications: support requests, feedback, and correspondence with Heureka Labs;
+•	SFTP transfer data: where User utilizes the SFTP file transfer feature (EULA Section 5.16), the credentials, address, or keys, the files transferred, associated transfer metadata (file names, sizes, transfer timestamps, IP addresses), and SFTP authentication logs;
+•	Messaging Integration data: where User opts into Messaging Integrations (including Telegram, email, and other channels), the linking codes, authentication credentials, and channel identifiers necessary to establish and maintain the integration, and records of User consent to each Integration.
 1.2 Information Collected Automatically
 •	Usage data: features accessed, agent interactions, Credit consumption, session duration;
 •	Device and technical data: device type, operating system, browser type, IP address, device identifiers;
 •	Device permission data: where User has affirmatively granted permission for hardware device access, relevant content (e.g., storage, audio, visual) and session-level records of such access (duration, feature context) solely to the extent necessary for Platform operation and security monitoring;
+•	Local context packaging data: compact, derived representations of locally stored context (including vector embeddings, rationale summaries, and condensed session history) transmitted to Heureka Labs's servers solely to support active agent inference requests by its AI agents, as described in EULA Section 5.12. Such data is retained on servers only for the duration of the relevant inference operation and deleted promptly thereafter;
+•	Visual capture data: where User has opted into Visual Capture Features (EULA Section 5.14), image or video content captured through connected hardware or software and transmitted to the Platform for processing, including OCR output and contextual annotations derived therefrom. Raw image data is retained on cloud infrastructure only for the duration of processing and deleted promptly thereafter unless User has explicitly enabled persistent storage;
 •	Log data: access logs, error reports, performance data;
 •	Backup data: backups and project data, as applicable;
 •	Platform memory data: conversation context retained within a User's account to personalize interactions, subject to User's control settings.
@@ -46,7 +50,9 @@ We use the information we collect to:
 •	Conduct internal analytics for quality assurance;
 •	Send service-related communications, including Terms updates;
 •	Comply with legal obligations and enforce Terms;
+•	Administer Promotional Programs, including verifying eligibility, awarding prizes or Credits, and fulfilling applicable legal requirements for contests, sweepstakes, or similar programs, in accordance with the terms of each applicable Promotional Program;
 •	Analyze optional Response Ratings submitted by Users to assess and improve the quality, accuracy, and relevance of Platform agent responses, identify systematic issues, and provide training signals for Platform models, as further described in EULA Section 5.11. This use is distinct from the prohibition on training AI models using User Data or Outputs described in Section 3 below;
+•	Process visual content submitted through Visual Capture Features to extract text, research-relevant information, and contextual annotations for integration into the User's Platform instance, as described in EULA Section 5.14;
 •	Use your organization's name, logo, and branding in promotional and marketing materials as described in EULA Section 4.3, subject to the opt-out right described therein.
 Heureka Labs may use aggregated, de-identified usage data such as feature interactions, tool usage patterns, and workflow analytics to improve Platform functionality, user experience, and product development. This use does not involve training AI models on User Data or Outputs.
 
@@ -60,7 +66,7 @@ We commit to the following:
 4.1 With Service Providers
 We may share information with trusted third-party vendors assisting in Platform operations (e.g., cloud hosting, payment processing). These vendors are bound by confidentiality obligations and may only use data to provide services on our behalf.
 4.2 With Other Users
-User Data is private. Data is shared with other Users only when a User explicitly shares a project (via the Platform or shared workspaces) and adds other Users as collaborators.
+User Data is private. Data is shared with other Users only when a User explicitly shares a project (via the Platform or shared workspaces) and adds other Users as collaborators. Where User participates in Lab Features as described in Section 5.7 of the Terms of Service, data associated with those features is shared with other authorized members of the User's Team who have been granted access to the relevant Lab Feature by a Team member.
 4.3 With Organizations
 For Users affiliated with an Account, the Organization’s administrators may access account-level administrative information (e.g., Credit usage) but such administrators do not have access to individual User Data, unless shared by the User, pursuant to a specific, documented written consent provided by the User, or where required by applicable law.
 4.4 Agent Third-Party Calls
@@ -69,7 +75,8 @@ Platform agents may make network calls to authorized third-party services to per
 We may disclose information if required by law, regulation, legal process, or governmental request, or to protect the rights, property, or safety of Heureka Labs, our users, or the public.
 4.6 Business Transfers
 In connection with a merger, acquisition, or sale of assets, User information may be transferred to the acquiring entity, subject to equivalent privacy protections.
-
+4.7 Messaging Integration Platforms
+Where User has opted into a Messaging Integration as described in EULA Section 5.13, Heureka Labs transmits Platform-generated content (including agent messages, notifications, and summaries) to the linked third-party messaging platform on User's behalf. Such transmissions are directed by User and are subject to the third-party platform's own privacy policy. Heureka Labs does not sell or otherwise share User Data with messaging platforms for their own marketing or analytics purposes. Messaging Integration linking data and channel identifiers may be retained for the duration of the active Integration.
 5. DATA STORAGE AND RETENTION
 5.1 Cloud Storage
 User Data on Heureka Labs's cloud servers is retained indefinitely unless deleted by User or until Account termination. At least thirty (30) days' notice will precede any planned deletion by Heureka Labs. Upon termination with notice under Section 7.2 of the Terms of Service, User has read-only download access to accessible, non-breaching User Data during the final five (5) days of the thirty (30) day notice period (the "Download Window"), with all access terminating at the end of the notice period. Upon immediate termination, Heureka Labs will, at its sole discretion and where appropriate given the circumstances of termination, provide a separate five (5) calendar day download window for accessible, non-breaching User Data. Notwithstanding the foregoing, data generated in violation of Heureka Labs's Terms of Service or EULA may be deleted immediately upon Account termination, subject to applicable legal hold, regulatory, or law enforcement preservation requirements. One archival backup copy may be retained for a commercially reasonable period following Account closure in accordance with standard backup rotation processes described in Section 5.3 of this Policy.
@@ -79,6 +86,8 @@ Files on User's local device are the User's sole responsibility.
 Heureka Labs maintains standard cloud backup and archival processes. A backup copy of User Data may exist even after User deletion and will be purged in the ordinary course of backup rotation. Backup copies of data generated in violation of Heureka Labs's Terms of Service or EULA are subject to deletion outside the ordinary backup rotation cycle upon Account termination for cause, consistent with Heureka Labs's rights under EULA Section 8.4(d) and subject to any applicable legal hold or regulatory preservation requirements.
 5.4 Usage Analytics Data
 Aggregated, de-identified usage analytics data is retained for a period not to exceed twenty-four (24) months, after which it is deleted or further anonymized in the ordinary course of Platform operations.
+5.5 Local Context Packages.
+Local Context Packages transmitted to Heureka Labs's servers pursuant to EULA Section 5.12 are retained on active server infrastructure only for the duration necessary to complete the relevant agent inference operation, and deleted from active storage no later than thirty (30) days following transmission. A security log entry recording the fact of transmission (without the content of the Package) may be retained beyond that period for security monitoring purposes.
 
 6. SECURITY
 6.1 We implement commercially reasonable administrative, technical, and physical security measures to protect User Data against unauthorized access, alteration, disclosure, or destruction.
@@ -108,7 +117,7 @@ Users may download accessible User Data during active account status at any time
 For Users located in the European Economic Area ("EEA") or United Kingdom, the GDPR Data Processing Addendum ("DPA"), available as Exhibit A to these Terms or upon request at support@heurekalabs.co, governs the processing of personal data. The following summary applies:
 9.1 Legal Bases for Processing
 We process personal data on the following legal bases:
-•	Contract performance: processing necessary to provide Platform services;
+•	Contract performance: processing necessary to provide Platform services (including integrations, processing visual content, and local context package processing);
 •	Legitimate interests: security monitoring, fraud prevention, Platform performance analytics, collection and use of optional Response Ratings for Platform quality improvement and training signal purposes (EULA Section 5.11), use of User and Organization names and marks in marketing and communications (EULA 4.3), and aggregated usage analytics for Platform improvement;
 •	Legal obligation: compliance with applicable laws;
 •	Consent: where required by applicable law.
@@ -215,11 +224,11 @@ ARTICLE 2: SCOPE AND ROLES
 ARTICLE 3: DETAILS OF PROCESSING
 3.1 Subject Matter. Heureka Labs's processing of Personal Data as Processor is limited to what is necessary to provide Platform services to Customer.
 3.2 Duration. Heureka Labs processes Personal Data for the duration of the customer relationship and as required by applicable law thereafter.
-3.3 Nature and Purpose — Processor Activities. Processing activities undertaken by Heureka Labs as Data Processor on behalf of Customer include: hosting and storage of User Data on Platform infrastructure; providing AI-assisted research tools, agents, and services; authentication and access management; customer support; security monitoring; and related Platform operations.
+3.3 Nature and Purpose — Processor Activities. Processing activities undertaken by Heureka Labs as Data Processor on behalf of Customer include: hosting and storage of User Data on Platform infrastructure; providing AI-assisted research tools, agents, and services; authentication and access management; customer support; security monitoring; packaging and temporary server-side processing of derived context representations (Local Context Packages) to support agent inference; processing of visual content submitted through Visual Capture Features; automated context consolidation operations; receiving and storing files transmitted by User via SFTP; and related Platform operations.
 3.4 Nature and Purpose — Controller Activities. Heureka Labs also processes certain personal data as an independent Data Controller for its own legitimate purposes, including aggregated usage analytics for Platform improvement and user experience optimization. This processing is undertaken pursuant to Article 2.2 of this DPA and Heureka Labs's legitimate interests as described in the Privacy Policy. Aggregated usage analytics data processed by Heureka Labs as Controller is retained for a period not to exceed twenty-four (24) months in accordance with the Privacy Policy. EU/UK Data Subjects may exercise their right to object to this processing under GDPR/UK GDPR Article 21 in accordance with Section 8.5(b) of the Privacy Policy. Heureka Labs will assess any such objection and cease or restrict the relevant processing unless Heureka Labs can demonstrate compelling legitimate grounds that override the Data Subject's interests, rights, and freedoms. To the extent Heureka Labs's Controller processing described in this Section involves transfer of personal data outside the EEA or UK, such transfers are governed by Article 5.3 of this DPA.
 3.5 Types of Personal Data. Depending on Customer's use of the Platform, Personal Data processed may include: identification data (name, email, job title); institutional affiliation; login credentials; usage data; research data inputs (including history and memory data) to the extent they contain Personal Data; and communications with Heureka Labs support.
 3.6 Categories of Data Subjects. Data Subjects may include: Customer's employees, researchers, and affiliates who use the Platform; any individuals whose Personal Data is included in research data uploaded by Customer. Customer warrants that any Personal Data of research subjects uploaded to the Platform is de-identified in accordance with Section 4.5 of the Terms of Service.
-3.7 Automated Processing. The Platform uses automated processing to personalize features and content presented to Users. As of the effective date, March 4, 2026, Heureka Labs does not make solely automated decisions that produce legal or similarly significant effects on Data Subjects within the meaning of GDPR Article 22. In the event Heureka Labs introduces processing that constitutes solely automated decision-making with legal or similarly significant effects under GDPR Article 22, Heureka Labs shall notify Customer in accordance with DPA Article 10.1, update this DPA to describe the relevant processing and implement any required GDPR Article 22 safeguards, and Customer shall have the right to object in accordance with that Article. Where Customer's use of the Platform involves automated processing that Customer determines may trigger GDPR Article 35, Customer should refer to DPA Article 4.6(c) for Heureka Labs's DPIA assistance obligations. Relevant technical documentation will be provided upon written request.
+3.7 Automated Processing. The Platform uses automated processing to personalize features and content presented to Users. As of the effective date, March 4, 2026, Heureka Labs does not make solely automated decisions that produce legal or similarly significant effects on Data Subjects within the meaning of GDPR Article 22. In the event Heureka Labs introduces processing that constitutes solely automated decision-making with legal or similarly significant effects under GDPR Article 22, Heureka Labs shall notify Customer in accordance with DPA Article 10.1, update this DPA to describe the relevant processing and implement any required GDPR Article 22 safeguards, and Customer shall have the right to object in accordance with that Article. Where Customer's use of the Platform involves automated processing that Customer determines may trigger GDPR Article 35, Customer should refer to DPA Article 4.6(c) for Heureka Labs's DPIA assistance obligations. Relevant technical documentation will be provided upon written request. For the avoidance of doubt, automated context consolidation operations described in EULA Section 5.15 constitute automated processing of User account data for operational purposes and do not constitute automated decision-making within the meaning of GDPR Article 22.
 
 ARTICLE 4: PROCESSOR OBLIGATIONS
 4.1 Instructions
@@ -341,6 +350,10 @@ Personal data	The following categories of personal data are transferred:
 •	Device permission data (where applicable): where User has granted device permissions under EULA Section 5.6, session-level metadata relating to such access
 •	Response quality feedback data: binary or categorical response ratings and any associated voluntary free-text comments submitted through the Platform's optional response feedback feature, linked to User Account identifiers and session data
 •	Local Memory data (desktop Software users only): conversation context, session history, and personalization data stored in Local Memory files on User's local device, accessible to Heureka Labs only where User has enabled cloud backup or cross-device sync features. Where Local Memory is stored exclusively on User's local device and not transmitted to Heureka Labs, Heureka Labs acts solely as the provider of the software mechanism and does not process this personal data as Controller or Processor
+•	Local context packaging data: derived representations of locally stored context transmitted to Heureka Labs servers to support AI agent inference, as described in EULA Section 5.12, to the extent such representations contain personal data
+•	Messaging Integration data: channel identifiers, linking codes, and platform-generated message content transmitted to third-party messaging platforms pursuant to EULA Section 5.13, to the extent such data contains personal data
+•	Visual capture data: image content transmitted for processing to the extent it contains personal data such as identifiable individuals in images. To the extent such data contains personal data, Users warrant that visual content does not contain biometric or special category personal data as defined in GDPR Article 9
+•	SFTP transfer metadata: file names, transfer timestamps, IP addresses
 
 B.3  Sensitive Data
 Sensitive / special category data	None transferred by default.
@@ -359,6 +372,10 @@ Nature of processing	Processing activities undertaken by Heureka Labs as Process
 •	Backup, archival, and disaster recovery operations
 •	Transmission of data to Sub-processors as listed in Annex III, to the extent necessary for Platform operations
 •	Deletion or return of personal data upon termination in accordance with DPA Article 4.8
+•	Local Context Packaging
+•	Visual Capture
+•	Context Consolidation
+•	SFTP transfers
 •	Collection and processing of optional User-submitted Response Ratings to assess Platform response quality and, where applicable, provide training signals for Platform improvement, in accordance with EULA Section 5.11 and the no-AI-training limitations set forth in Section 4.5 of the Terms of Service
 •	For desktop Software users: enabling Local Memory functionality via the Platform software; where cloud backup or sync is enabled by User, storage and retrieval of Local Memory data on Heureka Labs cloud infrastructure subject to User's backup settings
 
@@ -375,3 +392,4 @@ Retention	Personal data is retained for the duration of the Customer Account and
 
 B.8  Sub-processors
 Sub-processor transfers	For transfers to Sub-processors, see Annex III (Sub-Processor List). The subject matter, nature, and duration of Sub-processor processing is described in Annex III for each Sub-processor. Heureka Labs imposes data processing obligations on all Sub-processors no less stringent than those in this DPA (DPA Article 4.4).
+
